@@ -1,0 +1,40 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mock-api",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/-Volumes-INT-SSD-VOL2-DEVELOPMENT-mycalendar/1ab50214-0dbb-48aa-9cf8-dd6523e90e21/scratchpad/mock.mjs"
+      ],
+      "port": 3366
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "--config",
+        "web/vite.config.ts",
+        "--port",
+        "5187",
+        "--strictPort"
+      ],
+      "port": 5187
+    },
+    {
+      "name": "mockups",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/private/tmp/claude-501/-Volumes-INT-SSD-VOL2-DEVELOPMENT-mycalendar/1ab50214-0dbb-48aa-9cf8-dd6523e90e21/scratchpad/emu-server.mjs"
+      ],
+      "port": 5190
+    },
+    {
+      "name": "api-real",
+      "runtimeExecutable": "/private/tmp/claude-501/-Volumes-INT-SSD-VOL2-DEVELOPMENT-mycalendar/1ab50214-0dbb-48aa-9cf8-dd6523e90e21/scratchpad/run-api.sh",
+      "runtimeArgs": [],
+      "port": 3366
+    }
+  ]
+}
